@@ -52,4 +52,4 @@
 2. Установите расширение [PlatformIO IDE](https://platformio.org/install/ide?install=vscode)
 3. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/ВАШ_НИК/digital-recorder-es8311.git
+   git clone https://github.com/AlexAksen/digital-recorder-es8311.git
