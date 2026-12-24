@@ -1,0 +1,22 @@
+# PlatformIO
+.pio/
+.piolibdeps/
+
+# Arduino IDE
+/build/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
